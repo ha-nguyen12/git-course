@@ -1,0 +1,20 @@
+git commit --amend -> edit message commit trước đó
+git commit --amend -m"msg" -> edit msg của commit trước đó trực tiếp
+git restore --staged <file> -> đưa file ở vùng stg về working 
+git reset HEAD~1 -> undo 1 commit trước đó ở vùng repo về working
+
+tạo 3 file --> git chưa control khi chưa init
+run git init -> git contro 3 file -> file 1 2 3 -> ở vùng working
+run git commit -m"init projrct" -> lỗi vì chưa add
+run git add file 1 -> add file 1 vào vùng stg
+run git commit -m"add file" -> commit file 1 -> file 1 vào repo vs commit "add file"
+run git add . -> add toàn bộ file ở vùng working vào stg
+git restore --staged file2 ->đưa file 2 từ stg vè working
+run git commit -m"add all file" -> chỉ add file 3 bì file 2 đã chuyển về working trước đó
+run git reset HEAD~1 -> đưa file 3 từ repo về working
+
+git init -> git control flder lesson-3-git
+tạo file -> add file vào vùng working
+thêm file .gitignore -> add 2 dòng -> ignore file 1 và folder oops
+run git add . -> đưa file 2 vào stg -> vì file 1 + folder đã bị iggnore
+run commit -m"init prj" -> đưa file 2 vào vùng repo
